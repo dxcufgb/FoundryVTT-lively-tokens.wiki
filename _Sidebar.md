@@ -9,6 +9,7 @@
 
 **For module authors**
 - [API](API)
+- [Debug Recorder integration](Debug-Recorder-integration)
 
 **About**
 - [Credits](Credits)
